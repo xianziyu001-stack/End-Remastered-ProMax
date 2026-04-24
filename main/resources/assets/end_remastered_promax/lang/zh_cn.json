@@ -1,0 +1,107 @@
+{
+  "itemGroup.end_remastered_promax.environment_eye_tab": "末地：创世增强",
+  "curios.identifier.endeye": "末地之眼",
+  "curios.modifiers.endeye": "佩戴时：",
+  "tooltip.end_remastered_promax.eye.shift": "按住 Shift 查看详情",
+
+  "key.categories.end_remastered_promax": "末地创世增强",
+  "key.end_remastered_promax.vault_eye_teleport": "穹顶之眼传送",
+
+  "tooltip.end_remastered_promax.eye.mana": "",
+
+  "tooltip.end_remastered_promax.black_eye.1": "身处黑暗时获得伤害减免与伤害加成",
+  "tooltip.end_remastered_promax.black_eye.2": "亮度 < %s 时每低一级亮度 +%s%% 伤害减免、+%s%% 伤害",
+
+  "tooltip.end_remastered_promax.cold_eye.1": "免疫冻伤，攻击时削弱敌人",
+  "tooltip.end_remastered_promax.cold_eye.2": "施加缓慢 %s秒 (等级 %s)、虚弱 %s秒 (等级 %s)",
+  "tooltip.end_remastered_promax.cold_eye.3": "+4 护甲值",
+
+  "tooltip.end_remastered_promax.corrupted_eye.1": "攻击时自身受到额外伤害，目标受到额外伤害",
+  "tooltip.end_remastered_promax.corrupted_eye.2": "自身 -%s%% 最大生命值，目标 -%s%% 最大生命值",
+
+  "tooltip.end_remastered_promax.cryptic_eye.1": "根据身上附魔总等级增加伤害",
+  "tooltip.end_remastered_promax.cryptic_eye.2": "每级附魔 +%s%% 伤害",
+
+  "tooltip.end_remastered_promax.cursed_eye.1": "攻击你的生物将受到以下负面效果：",
+
+  "tooltip.end_remastered_promax.evil_eye.1": "-%s%% 受到的魔法伤害",
+
+  "tooltip.end_remastered_promax.exotic_eye.1": "+%s%% 所有属性",
+
+  "tooltip.end_remastered_promax.guardian_eye.1": "在水中免疫挖掘疲劳并获得水下呼吸",
+  "tooltip.end_remastered_promax.guardian_eye.2": "每 %s 秒对 %s 格内敌对生物造成缓慢 %s、挖掘疲劳 %s 及 %s%% 生命上限的魔法伤害",
+  "tooltip.end_remastered_promax.guardian_eye.3": "仅对敌对生物（非宠物）生效",
+
+  "tooltip.end_remastered_promax.lost_eye.1": "恢复穿戴及手持物品耐久",
+  "tooltip.end_remastered_promax.lost_eye.2": "恢复 %s%% 耐久，间隔 %s 秒",
+  "tooltip.end_remastered_promax.lost_eye.3": "+%s 近战伤害",
+  "tooltip.end_remastered_promax.lost_eye.4": "每次最多修复 %s 件物品",
+
+  "tooltip.end_remastered_promax.magical_eye.1": "对灾厄村民效果：",
+  "tooltip.end_remastered_promax.magical_eye.2": "+%s%% 造成伤害",
+  "tooltip.end_remastered_promax.magical_eye.3": "-%s%% 受到伤害",
+  "tooltip.end_remastered_promax.magical_eye.4": "%s%% 概率掉落不死图腾",
+
+  "tooltip.end_remastered_promax.nether_eye.1": "攻击着火的目标造成额外伤害",
+  "tooltip.end_remastered_promax.nether_eye.2": "主世界 +%s%%，下界 +%s%%",
+  "tooltip.end_remastered_promax.nether_eye.3": "免疫火焰伤害",
+
+  "tooltip.end_remastered_promax.old_eye.1": "拥有饥饿效果时持续恢复生命值",
+  "tooltip.end_remastered_promax.old_eye.2": "每 %.1f 秒恢复 %s%% 最大生命值 + %s 点生命值",
+
+  "tooltip.end_remastered_promax.rogue_eye.1": "攻击时概率掉落特殊战利品",
+  "tooltip.end_remastered_promax.rogue_eye.2": "掉落概率: %s%%",
+
+  "tooltip.end_remastered_promax.undead_eye.1": "受到致命伤害时触发",
+  "tooltip.end_remastered_promax.undead_eye.2": "取消伤害并恢复全部生命值，获得 %.1f 秒无敌",
+  "tooltip.end_remastered_promax.undead_eye.3": "冷却时间: %s 秒",
+
+  "tooltip.end_remastered_promax.witch_eye.1": "受伤时随机获得正面效果",
+  "tooltip.end_remastered_promax.witch_eye.2": "持续 %s 秒，触发概率 %s%%",
+  "tooltip.end_remastered_promax.witch_eye.3": "可触发效果：",
+
+  "tooltip.end_remastered_promax.wither_eye.1": "亡灵生物对你友善",
+  "tooltip.end_remastered_promax.wither_eye.2": "攻击你的生物会被附近 %s 格内的亡灵生物敌对",
+  "tooltip.end_remastered_promax.wither_eye.3": "亡灵生物列表：",
+
+  "item.end_remastered_promax.environment_eye": "环境之眼",
+  "tooltip.end_remastered_promax.environment_eye.1": "拥有它的人将不再畏惧火焰与冰霜，举手投足间携带着世界的恩赐",
+  "tooltip.end_remastered_promax.environment_eye.2": "拥有异国之眼、下界之眼、寒冰之眼的所有效果",
+  "tooltip.end_remastered_promax.environment_eye.3": "攻击时无视目标 %s%% 护甲",
+
+  "item.end_remastered_promax.enhance_eye": "提升之眼",
+  "tooltip.end_remastered_promax.enhance_eye":"取自泰坦的眼瞳，承载着黑暗、腐化与贪婪的力量",
+  "tooltip.end_remastered_promax.enhance_eye.1": "拥有漆黑之眼、腐化之眼、无赖之眼的所有效果",
+  "tooltip.end_remastered_promax.enhance_eye.2": "+%s 最大生命值",
+
+  "item.end_remastered_promax.weird_eye": "怪异之眼",
+  "item.end_remastered_promax.weird_eye.lore": "命运本身在低语：“你只能承受这么多。”",
+  "tooltip.end_remastered_promax.weird_eye.1": "拥有诅咒之眼、守卫者之眼、不死之眼的所有效果",
+  "tooltip.end_remastered_promax.weird_eye.cap_percent": "限伤: %s%% 最大生命值",
+  "tooltip.end_remastered_promax.weird_eye.cap_flat": "限伤: %s 点",
+  "tooltip.end_remastered_promax.weird_eye.cap_both": "限伤: %s%% 最大生命值 或 %s 点",
+
+  "item.end_remastered_promax.arcane_eye": "魔能之眼",
+  "item.end_remastered_promax.arcane_eye.lore": "有人说，这枚眼睛正在缓慢地吞噬佩戴者的理智，但谁又在乎呢？",
+  "tooltip.end_remastered_promax.arcane_eye.1": "拥有神秘之眼、恶魔之眼、巫师之眼的所有效果",
+  "tooltip.end_remastered_promax.arcane_eye.2": "免疫部分负面效果",
+  "tooltip.end_remastered_promax.arcane_eye.immunity_header": "免疫以下负面效果：",
+
+  "item.end_remastered_promax.ancient_eye": "古迹之眼",
+  "item.end_remastered_promax.ancient_eye.lore": "这颗眼睛记录着无数战士的过去与未来。而你现在，也成为这段历史的一部分。",
+  "tooltip.end_remastered_promax.ancient_eye.1": "拥有迷离之眼、魔力之眼、远古之眼的所有效果",
+  "tooltip.end_remastered_promax.ancient_eye.2": "攻击力高于阈值时获得加成，低于时固定为指定值",
+  "tooltip.end_remastered_promax.ancient_eye.detail_header": "攻击力修正详情：",
+  "tooltip.end_remastered_promax.ancient_eye.above_percent": "攻击力 > %s 时，伤害 +%s%%",
+  "tooltip.end_remastered_promax.ancient_eye.above_flat": "攻击力 > %s 时，伤害 +%s",
+  "tooltip.end_remastered_promax.ancient_eye.below_percent": "攻击力 ≤ %s 时，伤害固定为 %s%% 基础值",
+  "tooltip.end_remastered_promax.ancient_eye.below_flat": "攻击力 ≤ %s 时，伤害固定为 %s",
+
+  "item.end_remastered_promax.vault_eye": "穹顶之眼",
+  "item.end_remastered_promax.vault_eye.lore": "拥有它的人，将不再被任何规则所束缚。你已是行走的奇迹，是诸界之上唯一的穹顶。",
+  "item.end_remastered_promax.vault_eye.lore.1": "窥见万界，统御穹顶",
+  "tooltip.end_remastered_promax.vault_eye.1": "融合所有末影之眼的终极造物",
+  "tooltip.end_remastered_promax.vault_eye.trigger_key": "按下绑定键时传送到随机维度",
+  "tooltip.end_remastered_promax.vault_eye.trigger_undead": "触发不死之眼效果时传送到随机维度",
+  "tooltip.end_remastered_promax.vault_eye.trigger_both": "按下绑定键或触发不死效果时传送到随机维度"
+}

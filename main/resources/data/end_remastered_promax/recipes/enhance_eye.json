@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "endrem:black_eye" },
+    { "item": "endrem:corrupted_eye" },
+    { "item": "endrem:rogue_eye" }
+  ],
+  "result": {
+    "item": "end_remastered_promax:enhance_eye",
+    "count": 1
+  }
+}

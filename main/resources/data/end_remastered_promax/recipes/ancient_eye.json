@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "endrem:lost_eye" },
+    { "item": "endrem:magical_eye" },
+    { "item": "endrem:old_eye" }
+  ],
+  "result": {
+    "item": "end_remastered_promax:ancient_eye",
+    "count": 1
+  }
+}

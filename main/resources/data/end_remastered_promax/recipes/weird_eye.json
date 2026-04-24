@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "endrem:cursed_eye" },
+    { "item": "endrem:guardian_eye" },
+    { "item": "endrem:undead_eye" }
+  ],
+  "result": {
+    "item": "end_remastered_promax:weird_eye",
+    "count": 1
+  }
+}

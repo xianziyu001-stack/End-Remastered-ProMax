@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.example.xianziyu.end_remastered_promax.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "end_remastered_promax.refmap.json",
+  "mixins": [
+    "MobMixin",
+    "LivingEntityMixin"
+  ],
+  "client": [],
+  "server": []
+}

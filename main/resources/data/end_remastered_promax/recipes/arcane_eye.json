@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "endrem:cryptic_eye" },
+    { "item": "endrem:evil_eye" },
+    { "item": "endrem:witch_eye" }
+  ],
+  "result": {
+    "item": "end_remastered_promax:arcane_eye",
+    "count": 1
+  }
+}

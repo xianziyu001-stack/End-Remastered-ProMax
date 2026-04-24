@@ -1,0 +1,26 @@
+{
+  "values": [
+    "endrem:cold_eye",
+    "endrem:nether_eye",
+    "endrem:lost_eye",
+    "endrem:black_eye",
+    "endrem:corrupted_eye",
+    "endrem:old_eye",
+    "endrem:rogue_eye",
+    "endrem:cursed_eye",
+    "endrem:evil_eye",
+    "endrem:guardian_eye",
+    "endrem:magical_eye",
+    "endrem:wither_eye",
+    "endrem:witch_eye",
+    "endrem:undead_eye",
+    "endrem:exotic_eye",
+    "endrem:cryptic_eye",
+    "end_remastered_promax:environment_eye",
+    "end_remastered_promax:enhance_eye",
+    "end_remastered_promax:weird_eye",
+    "end_remastered_promax:arcane_eye",
+    "end_remastered_promax:ancient_eye",
+    "end_remastered_promax:vault_eye"
+  ]
+}

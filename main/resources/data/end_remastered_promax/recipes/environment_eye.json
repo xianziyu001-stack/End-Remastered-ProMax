@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "endrem:exotic_eye" },
+    { "item": "endrem:nether_eye" },
+    { "item": "endrem:cold_eye" }
+  ],
+  "result": {
+    "item": "end_remastered_promax:environment_eye",
+    "count": 1
+  }
+}
